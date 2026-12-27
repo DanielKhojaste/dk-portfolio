@@ -98,7 +98,7 @@ export const about = {
 	eyebrow: "About",
 	/** Words in [brackets] are highlighted in red when the section comes into view. */
 	headline: "I build web apps that are [fast], [reliable] and built to scale.",
-	text: "I'm Daniel, a software developer based in Canada. I work across the stack, from the interface you touch to the systems behind it.",
+	text: "I'm Daniel, a software developer based in Canada. I work across the stack, from the interface you touch to the systems behind it. I also spend part of my week coaching youth soccer at Nepean Hotspurs Soccer Club.",
 	facts: [
 		{ label: "Based in", value: profile.location },
 		{ label: "Focus", value: "Full-stack development" },

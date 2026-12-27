@@ -34,6 +34,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- About: the intro ends with one line on my part-time coaching: "I also spend part of my week
+  coaching youth soccer at Nepean Hotspurs Soccer Club."
 - Music (phones and tablets): long lines slide at their own, slower speed
   (`animation.music.marquee.mobileSpeed`).
 - Music (phones): a hovered song title drops its outline and a step of weight, so the filled
